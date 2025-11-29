@@ -1,50 +1,84 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Maven Repository 项目章程
 
-## Core Principles
+## 核心原则
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. 简单性优先
+- 优先使用成熟、稳定的技术栈
+- 避免过度工程化，只实现必要功能
+- 配置文件清晰，易于理解和维护
+- 文档完整，包含中文说明
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. 安全性
+- 仓库访问必须经过身份验证
+- 敏感信息（密码、token）不得硬编码
+- 定期更新安全补丁
+- 提供访问控制和权限管理
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. 可靠性
+- 数据持久化存储，防止数据丢失
+- 提供备份和恢复方案
+- 监控仓库运行状态
+- 记录详细的操作日志
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. 易用性
+- 提供清晰的安装和配置指南
+- 支持常见的构建工具（Maven、Gradle）
+- 提供 Web UI 进行仓库管理
+- 提供命令行工具和 API 接口
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. 可维护性
+- 使用标准化的目录结构
+- 配置与数据分离
+- 提供升级和迁移文档
+- 遵循最佳实践
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## 技术约束
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### 仓库管理器选择
+- 使用 Sonatype Nexus Repository Manager OSS
+- 直接安装运行（非 Docker 方式）
+- 支持 Maven、npm、Docker 等多种仓库格式
+- 优先使用最新稳定版本
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### 系统要求
+- Java 运行环境：JDK 8 或更高版本
+- 操作系统：支持 macOS、Linux、Windows
+- 磁盘空间：至少 10GB 可用空间
+- 内存：建议 4GB 以上
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### 存储策略
+- 数据目录独立于安装目录
+- 定期清理过期制品
+- 支持代理远程仓库（Maven Central等）
+- 提供私有仓库用于内部制品
 
-## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+## 开发工作流
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+### 项目结构
+- `/docs` - 文档目录
+- `/config` - 配置文件目录
+- `/scripts` - 自动化脚本目录
+- `/backup` - 备份文件目录
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+### 文档要求
+- 所有配置必须有注释说明
+- 提供完整的安装部署文档
+- 提供常见问题排查指南
+- 使用中文作为主要文档语言
+
+### 质量标准
+- 安装脚本必须可重复执行
+- 配置文件必须有示例和说明
+- 关键操作必须有确认提示
+- 错误信息必须清晰易懂
+
+## 治理规则
+
+本章程是项目的最高指导原则，所有技术决策和实施必须符合本章程的要求。
+
+- 所有配置变更必须有文档记录
+- 安全相关配置变更需要额外审查
+- 定期审查和更新本章程
+- 鼓励提出改进建议
+
+**版本**: 1.0.0 | **批准日期**: 2025-11-29 | **最后修订**: 2025-11-29

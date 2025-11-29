@@ -1,0 +1,46 @@
+# Nexus 数据和日志
+/var/nexus-data/
+/opt/nexus/
+
+# 备份文件
+backup/*.tar.gz
+backup/*.zip
+
+# 临时文件
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# 编辑器
+.vscode/
+.idea/
+*.sublime-*
+
+# 配置文件中的敏感信息
+config/*-local.*
+*.secret
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+
+# Node.js (如果有)
+node_modules/
+npm-debug.log*
+
+# 构建产物
+dist/
+build/
+*.egg-info/

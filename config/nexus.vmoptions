@@ -1,0 +1,15 @@
+-Xms2G
+-Xmx2G
+-XX:MaxDirectMemorySize=2G
+-XX:+UnlockDiagnosticVMOptions
+-XX:+LogVMOutput
+-XX:LogFile=/var/nexus-data/log/jvm.log
+-XX:-OmitStackTraceInFastThrow
+-Djava.net.preferIPv4Stack=true
+-Dkaraf.home=.
+-Dkaraf.base=.
+-Dkaraf.etc=etc/karaf
+-Djava.util.logging.config.file=etc/karaf/java.util.logging.properties
+-Dkaraf.data=/var/nexus-data
+-Dkaraf.log=/var/nexus-data/log
+-Djava.io.tmpdir=/var/nexus-data/tmp
